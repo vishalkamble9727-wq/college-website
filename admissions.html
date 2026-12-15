@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admissions | Sunrise college</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="admissions.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="index.html" class="logo"> Sunrise  college</a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="courses.html">Courses</a>
+            <a href="faculty.html">Faculty</a>
+            <a href="admissions.html" class="active">Admissions</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">YOUR FUTURE STARTS HERE</span>
+            <h1>Join <span> Sunrise college</span></h1>
+            <p>
+                Take the first step toward your dreams.
+                Explore our programs and submit your admission inquiry.
+            </p>
+            <a href="#application" class="btn">Apply Now</a>
+        </div>
+    </section>
+
+    <!-- Admission Benefits -->
+    <section class="benefits">
+        <div class="benefit-card">
+            <div class="benefit-icon">🎓</div>
+            <h3>Quality Education</h3>
+            <p>Build a strong foundation for your future career.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div class="benefit-icon">📚</div>
+            <h3>Multiple Courses</h3>
+            <p>Explore academic programs that match your interests.</p>
+        </div>
+
+        <div class="benefit-card">
+            <div class="benefit-icon">🌟</div>
+            <h3>Career Growth</h3>
+            <p>Develop valuable skills for future opportunities.</p>
+        </div>
+    </section>
+
+    <!-- Admission Steps -->
+    <section class="steps-section">
+        <div class="section-heading">
+            <span class="subtitle">SIMPLE AND EASY</span>
+            <h2>Admission Process</h2>
+            <p>Follow these steps to begin your admission journey.</p>
+        </div>
+
+        <div class="steps-grid">
+            <div class="step-card">
+                <span class="step-number">01</span>
+                <h3>Choose a Course</h3>
+                <p>Select a program that suits your interests and goals.</p>
+            </div>
+
+            <div class="step-card">
+                <span class="step-number">02</span>
+                <h3>Submit Inquiry</h3>
+                <p>Fill in your details using the form below.</p>
+            </div>
+
+            <div class="step-card">
+                <span class="step-number">03</span>
+                <h3>Verify Documents</h3>
+                <p>Prepare the documents required by the college.</p>
+            </div>
+
+            <div class="step-card">
+                <span class="step-number">04</span>
+                <h3>Confirmation</h3>
+                <p>Follow the official admission instructions from the college.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="application-section" id="application">
+
+        <div class="section-heading">
+            <span class="subtitle">START YOUR JOURNEY</span>
+            <h2>Admission Inquiry Form</h2>
+            <p>Enter your details to make an admission inquiry.</p>
+        </div>
+
+        <div class="application-container">
+
+            <div class="application-info">
+                <h3>Let's Build Your Future</h3>
+                <p>
+                    Complete the form with accurate information.
+                    Our sample form demonstrates the frontend design
+                    for a college admission inquiry.
+                </p>
+
+                <div class="info-point">
+                    <span>✓</span>
+                    Personal information
+                </div>
+
+                <div class="info-point">
+                    <span>✓</span>
+                    Preferred academic program
+                </div>
+
+                <div class="info-point">
+                    <span>✓</span>
+                    Previous education details
+                </div>
+
+                <div class="info-notice">
+                    Please verify the college's actual eligibility
+                    criteria, fees, and deadlines before applying.
+                </div>
+            </div>
+
+            <form class="application-form" action="#" method="post">
+
+                <h3>Student Information</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullname">Full Name *</label>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="dob">Date of Birth *</label>
+                        <input
+                            type="date"
+                            id="dob"
+                            name="dob"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            autocomplete="tel"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Residential Address *</label>
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="3"
+                        placeholder="Enter your address"
+                        required
+                    ></textarea>
+                </div>
+
+                <hr>
+
+                <h3>Academic Information</h3>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="course">Select Course *</label>
+                        <select id="course" name="course" required>
+                            <option value="">Choose a course</option>
+                            <option value="computer-science">
+                                Bachelor of Computer Science
+                            </option>
+                            <option value="business">
+                                Bachelor of Business Administration
+                            </option>
+                            <option value="commerce">
+                                Bachelor of Commerce
+                            </option>
+                            <option value="education">
+                                Education Studies
+                            </option>
+                            <option value="accounting">
+                                Accounting and Finance
+                            </option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="qualification">
+                            Last Qualification *
+                        </label>
+                        <select
+                            id="qualification"
+                            name="qualification"
+                            required
+                        >
+                            <option value="">Choose qualification</option>
+                            <option value="10th">Class 10</option>
+                            <option value="12th">Class 12</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="graduation">Graduation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="marks">Previous Exam Percentage</label>
+                    <input
+                        type="number"
+                        id="marks"
+                        name="marks"
+                        min="0"
+                        max="100"
+                        step="0.01"
+                        placeholder="Enter percentage (0–100)"
+                    >
+                </div>
+
+                <p class="required-note">* Required fields</p>
+
+                <button type="submit" class="submit-btn">
+                    Submit Inquiry →
+                </button>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <h3> Sunrise college</h3>
+        <p>Learn Today, Lead Tomorrow</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="courses.html">Courses</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026  Sunrise college. All rights reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
+

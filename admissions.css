@@ -1,0 +1,498 @@
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263449;
+    background: #f7f9fc;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px 7%;
+    background: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #1456a0;
+}
+
+.navbar {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #263449;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #1976d2;
+}
+
+/* ===== HERO ===== */
+.hero {
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+    padding: 65px 8%;
+    color: white;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(8, 31, 65, 0.93),
+            rgba(8, 31, 65, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 680px;
+}
+
+.tag {
+    display: inline-block;
+    color: #ffd166;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #ffd166;
+}
+
+.hero p {
+    color: #eef4ff;
+    font-size: 16px;
+    margin-bottom: 25px;
+    max-width: 560px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 6px;
+    background: #1976d2;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0d4e91;
+    transform: translateY(-2px);
+}
+
+/* ===== SECTION HEADINGS ===== */
+.section-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.subtitle {
+    color: #1976d2;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #12345a;
+    font-size: 34px;
+    margin: 10px 0;
+}
+
+.section-heading p {
+    color: #687386;
+    font-size: 15px;
+}
+
+/* ===== BENEFITS ===== */
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 55px 7%;
+    background: #ffffff;
+}
+
+.benefit-card {
+    text-align: center;
+    padding: 28px 22px;
+    border: 1px solid #edf0f5;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(20, 52, 90, 0.06);
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(20, 52, 90, 0.12);
+}
+
+.benefit-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.benefit-card h3 {
+    color: #12345a;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    color: #687386;
+    font-size: 14px;
+}
+
+/* ===== ADMISSION STEPS ===== */
+.steps-section {
+    padding: 70px 7%;
+    background: #f7f9fc;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.step-card {
+    padding: 25px 22px;
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e8edf4;
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-5px);
+    border-color: #1976d2;
+}
+
+.step-number {
+    display: inline-block;
+    color: #1976d2;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.step-card h3 {
+    color: #12345a;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    color: #687386;
+    font-size: 14px;
+}
+
+/* ===== APPLICATION SECTION ===== */
+.application-section {
+    padding: 70px 7%;
+    background: #ffffff;
+}
+
+.application-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.4fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* ===== APPLICATION INFORMATION ===== */
+.application-info {
+    padding: 35px;
+    border-radius: 12px;
+    background: #12345a;
+    color: #ffffff;
+}
+
+.application-info h3 {
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.application-info > p {
+    color: #dbe7f7;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.info-point {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.info-point span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #ffd166;
+    color: #12345a;
+    font-weight: bold;
+}
+
+.info-notice {
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffd166;
+    font-size: 13px;
+}
+
+/* ===== APPLICATION FORM ===== */
+.application-form {
+    padding: 35px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    box-shadow: 0 5px 25px rgba(20, 52, 90, 0.08);
+}
+
+.application-form h3 {
+    color: #12345a;
+    font-size: 23px;
+    margin-bottom: 24px;
+}
+
+.application-form hr {
+    border: none;
+    border-top: 1px solid #e8edf4;
+    margin: 28px 0;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #263449;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d7dfeb;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #263449;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #98a3b3;
+}
+
+.required-note {
+    color: #687386;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.submit-btn {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #1976d2;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #0d4e91;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    padding: 30px 7%;
+    text-align: center;
+    background: #0b203b;
+    color: #ffffff;
+}
+
+.footer h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.footer p {
+    color: #dbe7f7;
+    font-size: 14px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffd166;
+}
+
+.copyright {
+    border-top: 1px solid #30445e;
+    padding-top: 18px;
+    margin-top: 15px;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 1000px) {
+    .header {
+        justify-content: center;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .application-container {
+        grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 600px) {
+    .header {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .navbar {
+        gap: 12px 16px;
+    }
+
+    .hero {
+        min-height: 320px;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .benefits,
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits,
+    .steps-section,
+    .application-section {
+        padding: 45px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .application-info,
+    .application-form {
+        padding: 24px;
+    }
+
+    .footer-links {
+        gap: 14px;
+    }
+}
